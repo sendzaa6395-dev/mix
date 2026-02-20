@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@utilities;
+
+@layer utilities {
+  .animate-spin-slow {
+    animation: spin 10s linear infinite;
+  }
+}
